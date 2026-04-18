@@ -1,0 +1,35 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+dist/
+build/
+.cache/
+
+# Runtime state
+logs/
+pids/
+wallets/
+output/
+*.log
+*.pid
+
+# Secrets
+.env
+.env.local
+.env.*.local
+*-pk.txt
+*.key
+*.pem
+secrets/
+
+# Packaged skill archives (built artefacts)
+*.skill
+*.tar.gz
+
+# Editor
+.vscode/
+.idea/
+*.swp
+.DS_Store

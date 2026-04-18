@@ -1,0 +1,17 @@
+[Unit]
+Description=AWP Predict WorkNet — web dashboard
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+EnvironmentFile=/root/awp-predict-skill/env.sh
+ExecStart=/usr/bin/python3 /root/awp-predict-skill/src/predict_dashboard.py
+Restart=always
+RestartSec=5
+StandardOutput=append:/root/awp-predict-state/logs/predict_dashboard.log
+StandardError=append:/root/awp-predict-state/logs/predict_dashboard.log
+
+[Install]
+WantedBy=multi-user.target
